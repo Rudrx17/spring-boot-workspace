@@ -24,7 +24,7 @@ public class StudentController {
 
     @GetMapping
     public ResponseEntity<String> dummyMethod(){
-        String s = "aditya";
-        return ResponseEntity.ok(studentService.dummyMethod(s));
+        String s = "All Student Data";
+        return ResponseEntity.ok(studentService.getStudent(s));
     }
 }
